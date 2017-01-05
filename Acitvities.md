@@ -1,5 +1,4 @@
-# ecChain
-Simple block chain library
+# ecChain Activities
 
 ## Events
 
